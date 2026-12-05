@@ -1,0 +1,8 @@
+{
+  "name": "indesign-news-agent-v2",
+  "version": "2.0.0",
+  "description": "Desktop wrapper for InDesign News Agent V2",
+  "main": "main.js",
+  "scripts": {"start": "electron ."},
+  "devDependencies": {"electron": "^35.0.0"}
+}
